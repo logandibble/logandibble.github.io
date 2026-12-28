@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://logandibble.com.au/sitemap.xml
