@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /clips/creator-or-consumer
+Disallow: /films/creator-or-consumer
+Disallow: /frames/creator-or-consumer
+Disallow: /small/*/creator-or-consumer
 
 Sitemap: https://logandibble.com.au/sitemap.xml
